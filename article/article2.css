@@ -1,0 +1,83 @@
+/* Style global */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  header {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 60px 20px 20px;
+  }
+  
+  header h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  
+  header p {
+    color: #d1d5db;
+    font-size: 1em;
+    margin: 0;
+  }
+  
+  /* Article */
+  main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  article p {
+    margin-bottom: 30px;
+    text-align: justify;
+  }
+  
+  /* Graphiques */
+  .graph-container {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 40px 0;
+  }
+  
+  .graph-container h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #1f2937;
+    font-size: 1.2em;
+  }
+  
+  .flourish-embed {
+    width: 100%;
+    height: 500px;
+  }
+  
+  /* Bouton retour */
+  .back {
+    text-align: center;
+    margin: 50px 0 30px 0;
+  }
+  
+  .back a {
+    display: inline-block;
+    background-color: #1f2937;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  
+  .back a:hover {
+    background-color: #374151;
+    transform: scale(1.05);
+  }
+  
